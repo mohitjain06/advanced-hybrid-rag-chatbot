@@ -10,4 +10,3 @@ chromadb
 rank-bm25
 pytest
 httpx
-python-3.11.11
