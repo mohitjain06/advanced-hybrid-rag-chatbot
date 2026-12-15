@@ -5,3 +5,8 @@ sentence-transformers
 scikit-learn
 ollama
 python-docx
+langchain-text-splitters
+chromadb
+rank-bm25
+pytest
+httpx
